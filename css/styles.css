@@ -1,0 +1,301 @@
+/* Reset Básico de estilos*/
+ *{
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+ }
+ /* Variáveis de cores e fontes*/
+ :root{
+     --cor-primaria: #1b365d;
+     --cor-primaria-hover:#122440;
+     --cor-destaque:#2563eb;
+     --cor-fundo:#f8fafc;
+     --cor-superficie:#ffffff;
+     --cor-texto: #1e293b;
+     --cor-texto-suave:#64748b;
+     --cor-borda:#e2e8f0;
+     --fonte-padrao: system-ui,-apple-system, BlinkMacSystemFont,'segoe UI',Reboto, sans-serif;
+ }
+ /* configuração geral do corpo*/
+ body{
+    font-family: var(--fonte-padrao);
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    line-height:1.6;
+ }
+ /* Container de largura padrão*/
+ .container {
+    max-width:1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+/*cabeçalho principal*/
+.header-principal{
+    background-color:var(--cor-superficie);
+    border-bottom: 1px solid var(--cor-borda);
+    position: stick;
+    top: 0;
+    z-index:100;
+}
+
+.container-header{
+    max-width:1100px;
+    margin:0 auto;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+/* Marca/Título*/
+.marca h2{
+    font-size:1.25rem;
+    color: var (--cor-primaria);
+    font-weight: 700;
+}
+.marca span{
+    font-size: 0.8rem;
+    color: var(--cor-texto-suave);
+    display: block;
+}
+/* Menu de navegação*/
+.nav-menu ul{
+    display:flex;
+    list-style:none;
+    gap: 20px;
+    align-items: center;
+}
+.nav-menu a {
+ text-decoration: none;
+ color : var(--cor-texto);
+ font-size:0.95rem;
+ font-weight: 500;
+ transition: color 0.2s;
+}
+
+.nav-menu a :hover{
+    color: var(--cor-destaque);
+}
+/*botão destacado no menu*/
+.btn-contato{
+    background-color: var(--cor-primaria);
+    color:#ffffff !important;
+    padding: 8px 16px;
+    border: radius 6px;
+}
+.btn-contato:hover{
+    background-color: var(--cor-primaria-hover);
+}
+/*seção de destaque / hero*/
+.hero-section{
+    background-color: var(--cor-primaria);
+    color:#ffffff;
+    padding:80px 0;
+    text-align:center;
+}
+
+.hero-conteudo{
+    max-width:800px;
+    margin:0 auto;
+}
+/* tag pequena de destaque acima do titulo*/
+.tag-destque{
+    display: inline-block;
+    background-color:rgba (255,255,255, 0.15);
+    color:#ffffff;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight:600;
+    margin-bottom:20px;
+    text-transform: uppercase;
+    letter-spacing: 0.5x;
+}
+.hero-section h1 {
+    font-size: 2.5rem;
+    font-weight:700;
+    line-height:1.2;
+    margin-bottom:20px;
+}
+.hero-section p {
+    font-size:1.15rem;
+    color:#cbd5e1;
+    margin-bottom:35px;
+}
+/*agrupamento de botões da hero*/
+.hero-acoes{
+    display:flex;
+    justify-content:center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+/* estilo do botão principal*/
+.btn-principal {
+    background-color: var(--cor-destaque);
+    color: #ffffff;
+    text-decoration:none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-weight:600;
+    transition: background-color 0.2s;
+}
+/* estilo do botão secundário */
+.btn-secundario{
+    background-color: transparent;
+    color: #ffffff;
+    border: 1px solid rgba(255,255,255, 0.3);
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background-color 0.2s, border-color- 0.2s;
+    }
+    .btn-secundario:hover{
+        background-color: rgba(255,255,255, 0.1);
+        border-color:#ffffff;
+    }
+     /* Seção de Informações / Atuação */
+.secao-info {
+    padding: 80px 0;
+    background-color: var(--cor-fundo);
+}
+
+.info-cabecalho {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 50px auto;
+}
+
+.info-cabecalho h2 {
+    font-size: 2rem;
+    color: var(--cor-primaria);
+    margin-bottom: 12px;
+}
+
+.info-cabecalho p {
+    color: var(--cor-texto-suave);
+    font-size: 1.05rem;
+}
+
+/* Grade de Cartões (Grid) */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+/* Estilo do Card Individual */
+.card {
+    background-color: var(--cor-superficie);
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid var(--cor-borda);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+}
+
+.card h3 {
+    font-size: 1.25rem;
+    color: var(--cor-primaria);
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: var(--cor-texto-suave);
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+CSS
+/* Seção do Formulário */
+.secao-formulario {
+    padding: 80px 0;
+    background-color: var(--cor-superficie);
+}
+
+.formulario-box {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: var(--cor-fundo);
+    padding: 40px;
+    border-radius: 12px;
+    border: 1px solid var(--cor-borda);
+}
+
+.formulario-box h2 {
+    font-size: 1.8rem;
+    color: var(--cor-primaria);
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.formulario-box p {
+    color: var(--cor-texto-suave);
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 0.95rem;
+}
+
+/* Agrupamento dos Campos */
+.campo-grupo {
+    margin-bottom: 20px;
+}
+
+.campo-grupo label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: var(--cor-texto);
+    font-size: 0.9rem;
+}
+
+.campo-grupo input,
+.campo-grupo textarea {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid var(--cor-borda);
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    color: var(--cor-texto);
+    background-color: var(--cor-superficie);
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.campo-grupo input:focus,
+.campo-grupo textarea:focus {
+    outline: none;
+    border-color: var(--cor-destaque);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* Botão de Envio */
+.btn-enviar {
+    width: 100%;
+    background-color: var(--cor-primaria);
+    color: #ffffff;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-enviar:hover {
+    background-color: var(--cor-primaria-hover);
+}
+
+/* Rodapé */
+.rodape-principal {
+    background-color: var(--cor-primaria);
+    color: #94a3b8;
+    padding: 30px 0;
+    text-align: center;
+    font-size: 0.85rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
